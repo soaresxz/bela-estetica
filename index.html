@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- SEO Primary Meta Tags -->
+    <title>Bela Estética | Clínica de Estética em Aracaju - Sergipe</title>
+    <meta name="title" content="Bela Estética | Clínica de Estética em Aracaju - Sergipe">
+    <meta name="description" content="A Bela Estética é referência em tratamentos estéticos em Aracaju-SE. Harmonização facial, botox, preenchimento labial, limpeza de pele e muito mais. Agende sua avaliação!">
+    <meta name="keywords" content="clínica estética Aracaju, harmonização facial Sergipe, botox Aracaju, preenchimento labial, limpeza de pele, peeling, microagulhamento, estética avançada, beleza Aracaju">
+    <meta name="author" content="Bela Estética">
+    <meta name="robots" content="index, follow">
+    <!-- canonical: definir após deploy na Vercel -->
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="">
+    <meta property="og:title" content="Bela Estética | Clínica de Estética em Aracaju - Sergipe">
+    <meta property="og:description" content="Transforme sua beleza com os melhores tratamentos estéticos de Aracaju. Harmonização facial, botox, preenchimento e mais. Agende agora!">
+    <meta property="og:image" content="images/hero-treatment.png">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Bela Estética">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="">
+    <meta property="twitter:title" content="Bela Estética | Clínica de Estética em Aracaju - Sergipe">
+    <meta property="twitter:description" content="Transforme sua beleza com os melhores tratamentos estéticos de Aracaju. Agende sua avaliação!">
+    <meta property="twitter:image" content="images/hero-treatment.png">
+
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BeautySalon",
+        "name": "Bela Estética",
+        "description": "Clínica de estética avançada em Aracaju, Sergipe. Especializada em harmonização facial, botox, preenchimento labial e tratamentos faciais.",
+        "url": "",
+        "telephone": "+5579999999999",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Av. Barão de Maruim, 500",
+            "addressLocality": "Aracaju",
+            "addressRegion": "SE",
+            "postalCode": "49010-340",
+            "addressCountry": "BR"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "-10.9091",
+            "longitude": "-37.0677"
+        },
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+                "opens": "08:00",
+                "closes": "18:00"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "Saturday",
+                "opens": "08:00",
+                "closes": "13:00"
+            }
+        ],
+        "priceRange": "$$",
+        "image": "images/clinic-exterior.png",
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "247"
+        }
+    }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===================== HEADER / NAVBAR ===================== -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#inicio" class="nav__logo">
+                <span class="logo-icon">✦</span> Bela <span class="logo-highlight">Estética</span>
+            </a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#inicio" class="nav__link active">Início</a></li>
+                    <li class="nav__item"><a href="#sobre" class="nav__link">Sobre</a></li>
+                    <li class="nav__item"><a href="#servicos" class="nav__link">Serviços</a></li>
+                    <li class="nav__item"><a href="#depoimentos" class="nav__link">Depoimentos</a></li>
+                    <li class="nav__item"><a href="#faq" class="nav__link">FAQ</a></li>
+                    <li class="nav__item"><a href="#contato" class="nav__link">Contato</a></li>
+                </ul>
+                <div class="nav__close" id="nav-close">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </div>
+            </div>
+
+            <div class="nav__toggle" id="nav-toggle">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="inicio">
+        <div class="hero__particles" id="hero-particles"></div>
+        <div class="hero__content container">
+            <div class="hero__data animate-on-scroll">
+                <span class="hero__subtitle">✦ Clínica de Estética Avançada em Aracaju</span>
+                <h1 class="hero__title">Realce sua <span class="text-gradient">beleza natural</span> com quem entende</h1>
+                <p class="hero__description">Tratamentos estéticos personalizados com tecnologia de ponta e profissionais especializados. Sua autoestima merece esse cuidado.</p>
+                <div class="hero__buttons">
+                    <a href="https://wa.me/5579999999999?text=Olá!%20Gostaria%20de%20agendar%20uma%20avaliação%20na%20Bela%20Estética!" class="btn btn--primary" target="_blank" rel="noopener" id="hero-cta">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        Agendar Avaliação
+                    </a>
+                    <a href="#servicos" class="btn btn--outline" id="hero-services-btn">Nossos Serviços</a>
+                </div>
+            </div>
+            <div class="hero__image animate-on-scroll" data-delay="200">
+                <div class="hero__image-wrapper">
+                    <img src="images/hero-treatment.png" alt="Tratamento estético na Bela Estética em Aracaju" width="600" height="500" loading="eager">
+                    <div class="hero__image-decoration"></div>
+                </div>
+                <div class="hero__float-card hero__float-card--1 animate-float">
+                    <span class="float-card__icon">⭐</span>
+                    <div>
+                        <strong>4.9/5</strong>
+                        <small>+247 avaliações</small>
+                    </div>
+                </div>
+                <div class="hero__float-card hero__float-card--2 animate-float" style="animation-delay: 1s;">
+                    <span class="float-card__icon">💆‍♀️</span>
+                    <div>
+                        <strong>+3.000</strong>
+                        <small>clientes atendidos</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero__wave">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0,64 C480,120 960,0 1440,64 L1440,120 L0,120 Z" fill="var(--color-white)"/></svg>
+        </div>
+    </section>
+
+    <!-- ===================== SOBRE ===================== -->
+    <section class="about section" id="sobre">
+        <div class="container">
+            <div class="about__grid">
+                <div class="about__image animate-on-scroll">
+                    <div class="about__image-wrapper">
+                        <img src="images/clinic-exterior.png" alt="Fachada da Clínica Bela Estética em Aracaju" width="560" height="420" loading="lazy">
+                        <div class="about__image-badge">
+                            <span class="badge__number">8+</span>
+                            <span class="badge__text">Anos de<br>experiência</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about__data animate-on-scroll" data-delay="200">
+                    <span class="section__subtitle">✦ Conheça nossa clínica</span>
+                    <h2 class="section__title">A beleza natural realçada é uma das formas mais lindas de <span class="text-gradient">viver</span></h2>
+                    <p class="about__description">Na <strong>Bela Estética</strong>, a beleza é cuidada com precisão e carinho, para que você se sinta confiante e radiante em cada detalhe do seu ser. Localizada no coração de Aracaju, nossa clínica combina tecnologia de última geração com o acolhimento que você merece.</p>
+                    <ul class="about__features">
+                        <li class="about__feature">
+                            <span class="feature__icon">🏥</span>
+                            <div>
+                                <strong>Ambiente Premium</strong>
+                                <p>Espaço moderno e acolhedor projetado para seu conforto</p>
+                            </div>
+                        </li>
+                        <li class="about__feature">
+                            <span class="feature__icon">👩‍⚕️</span>
+                            <div>
+                                <strong>Profissionais Qualificados</strong>
+                                <p>Equipe com certificações e especializações avançadas</p>
+                            </div>
+                        </li>
+                        <li class="about__feature">
+                            <span class="feature__icon">🔬</span>
+                            <div>
+                                <strong>Tecnologia Avançada</strong>
+                                <p>Equipamentos de ponta para resultados surpreendentes</p>
+                            </div>
+                        </li>
+                    </ul>
+                    <a href="https://wa.me/5579999999999?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20a%20Bela%20Estética!" class="btn btn--primary" target="_blank" rel="noopener" id="about-cta">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        Fale Conosco
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SERVIÇOS ===================== -->
+    <section class="services section" id="servicos">
+        <div class="container">
+            <div class="section__header animate-on-scroll">
+                <span class="section__subtitle">✦ Nossos Serviços</span>
+                <h2 class="section__title">Tratamentos exclusivos para <span class="text-gradient">realçar sua beleza</span></h2>
+                <p class="section__description">Procedimentos estéticos realizados com as técnicas mais avançadas do mercado, garantindo resultados naturais e seguros.</p>
+            </div>
+
+            <div class="services__grid">
+                <article class="service-card animate-on-scroll" data-delay="0">
+                    <div class="service-card__icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+                    </div>
+                    <h3 class="service-card__title">Harmonização Facial</h3>
+                    <p class="service-card__text">Proporção e equilíbrio para o seu rosto com técnicas modernas e resultados naturais.</p>
+                    <a href="https://wa.me/5579999999999?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20Harmonização%20Facial" class="service-card__link" target="_blank" rel="noopener">Saiba mais →</a>
+                </article>
+
+                <article class="service-card animate-on-scroll" data-delay="100">
+                    <div class="service-card__icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a10 10 0 0 1 10 10c0 5.523-4.477 10-10 10S2 17.523 2 12"/><path d="M12 6v6l4 2"/></svg>
+                    </div>
+                    <h3 class="service-card__title">Botox</h3>
+                    <p class="service-card__text">Suavize linhas de expressão e rugas com aplicação precisa de toxina botulínica.</p>
+                    <a href="https://wa.me/5579999999999?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20Botox" class="service-card__link" target="_blank" rel="noopener">Saiba mais →</a>
+                </article>
+
+                <article class="service-card animate-on-scroll" data-delay="200">
+                    <div class="service-card__icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 16.5c-1.5 1.5-2.5 3-3 4.5 1.5-.5 3-1.5 4.5-3l8-8-1.5-1.5-8 8z"/><path d="M15.5 7l1.5 1.5 2.5-2.5c.83-.83.83-2.17 0-3-.83-.83-2.17-.83-3 0L14 5.5l1.5 1.5z"/></svg>
+                    </div>
+                    <h3 class="service-card__title">Preenchimento Labial</h3>
+                    <p class="service-card__text">Lábios definidos e volumosos com ácido hialurônico de alta qualidade.</p>
+                    <a href="https://wa.me/5579999999999?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20Preenchimento%20Labial" class="service-card__link" target="_blank" rel="noopener">Saiba mais →</a>
+                </article>
+
+                <article class="service-card animate-on-scroll" data-delay="0">
+                    <div class="service-card__icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                    </div>
+                    <h3 class="service-card__title">Limpeza de Pele</h3>
+                    <p class="service-card__text">Procedimento completo para remover impurezas e renovar a saúde da sua pele.</p>
+                    <a href="https://wa.me/5579999999999?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20Limpeza%20de%20Pele" class="service-card__link" target="_blank" rel="noopener">Saiba mais →</a>
+                </article>
+
+                <article class="service-card animate-on-scroll" data-delay="100">
+                    <div class="service-card__icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3v18M5.636 5.636l12.728 12.728M3 12h18M5.636 18.364L18.364 5.636"/></svg>
+                    </div>
+                    <h3 class="service-card__title">Peeling Químico</h3>
+                    <p class="service-card__text">Renovação celular profunda para uma pele mais luminosa, uniforme e rejuvenescida.</p>
+                    <a href="https://wa.me/5579999999999?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20Peeling%20Químico" class="service-card__link" target="_blank" rel="noopener">Saiba mais →</a>
+                </article>
+
+                <article class="service-card animate-on-scroll" data-delay="200">
+                    <div class="service-card__icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+                    </div>
+                    <h3 class="service-card__title">Microagulhamento</h3>
+                    <p class="service-card__text">Estimula colágeno naturalmente para tratar cicatrizes, manchas e linhas finas.</p>
+                    <a href="https://wa.me/5579999999999?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20Microagulhamento" class="service-card__link" target="_blank" rel="noopener">Saiba mais →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== RESULTADOS / STATS ===================== -->
+    <section class="stats section">
+        <div class="container">
+            <div class="stats__grid animate-on-scroll">
+                <div class="stat-item">
+                    <span class="stat-item__number" data-count="3000">0</span><span class="stat-item__plus">+</span>
+                    <span class="stat-item__label">Clientes Satisfeitos</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-item__number" data-count="8">0</span><span class="stat-item__plus">+</span>
+                    <span class="stat-item__label">Anos de Experiência</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-item__number" data-count="15">0</span><span class="stat-item__plus">+</span>
+                    <span class="stat-item__label">Procedimentos</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-item__number" data-count="247">0</span>
+                    <span class="stat-item__label">Avaliações 5 Estrelas</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== GALERIA / CLÍNICA ===================== -->
+    <section class="gallery section">
+        <div class="container">
+            <div class="section__header animate-on-scroll">
+                <span class="section__subtitle">✦ Nossa Estrutura</span>
+                <h2 class="section__title">Um espaço pensado para o seu <span class="text-gradient">bem-estar</span></h2>
+            </div>
+            <div class="gallery__grid animate-on-scroll">
+                <div class="gallery__item gallery__item--large">
+                    <img src="images/clinic-interior.png" alt="Interior moderno da Clínica Bela Estética" width="800" height="500" loading="lazy">
+                    <div class="gallery__overlay">
+                        <span>Sala de Tratamento</span>
+                    </div>
+                </div>
+                <div class="gallery__item">
+                    <img src="images/clinic-exterior.png" alt="Fachada da Bela Estética em Aracaju" width="400" height="300" loading="lazy">
+                    <div class="gallery__overlay">
+                        <span>Nossa Fachada</span>
+                    </div>
+                </div>
+                <div class="gallery__item">
+                    <img src="images/hero-treatment.png" alt="Atendimento estético personalizado" width="400" height="300" loading="lazy">
+                    <div class="gallery__overlay">
+                        <span>Atendimento VIP</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== DEPOIMENTOS ===================== -->
+    <section class="testimonials section" id="depoimentos">
+        <div class="container">
+            <div class="section__header animate-on-scroll">
+                <span class="section__subtitle">✦ Depoimentos</span>
+                <h2 class="section__title">O que nossas clientes <span class="text-gradient">dizem</span></h2>
+                <p class="section__description">A satisfação das nossas clientes é o nosso maior orgulho. Confira relatos de quem já transformou sua autoestima conosco.</p>
+            </div>
+
+            <div class="testimonials__slider animate-on-scroll">
+                <div class="testimonials__track" id="testimonials-track">
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__stars">★★★★★</div>
+                        <p class="testimonial-card__text">"Fiz harmonização facial na Bela Estética e o resultado ficou incrível! Super natural, exatamente como eu queria. A equipe é maravilhosa e me deixou super confortável durante todo o procedimento."</p>
+                        <div class="testimonial-card__author">
+                            <div class="testimonial-card__avatar">MC</div>
+                            <div>
+                                <strong>Mariana Costa</strong>
+                                <span>Harmonização Facial</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__stars">★★★★★</div>
+                        <p class="testimonial-card__text">"Ambiente lindo e acolhedor! Fiz minha limpeza de pele e já saí com a pele renovada. As profissionais são atenciosas e super competentes. Recomendo de olhos fechados!"</p>
+                        <div class="testimonial-card__author">
+                            <div class="testimonial-card__avatar">AS</div>
+                            <div>
+                                <strong>Amanda Santos</strong>
+                                <span>Limpeza de Pele</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__stars">★★★★★</div>
+                        <p class="testimonial-card__text">"Melhor clínica de estética de Aracaju! Fiz botox e preenchimento labial. O resultado ficou natural e elegante. A Dra. tem mãos de fada! Voltarei com certeza."</p>
+                        <div class="testimonial-card__author">
+                            <div class="testimonial-card__avatar">JO</div>
+                            <div>
+                                <strong>Juliana Oliveira</strong>
+                                <span>Botox + Preenchimento</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__stars">★★★★★</div>
+                        <p class="testimonial-card__text">"Estava com muita acne e marquei uma consulta na Bela Estética. Depois de algumas sessões de peeling e microagulhamento, minha pele mudou completamente! Estou me amando."</p>
+                        <div class="testimonial-card__author">
+                            <div class="testimonial-card__avatar">CF</div>
+                            <div>
+                                <strong>Camila Ferreira</strong>
+                                <span>Peeling + Microagulhamento</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__stars">★★★★★</div>
+                        <p class="testimonial-card__text">"Nunca pensei que um procedimento estético pudesse mudar tanto minha autoestima. O preenchimento labial ficou perfeito, ninguém acredita que é preenchimento! Super indico a Bela Estética."</p>
+                        <div class="testimonial-card__author">
+                            <div class="testimonial-card__avatar">LR</div>
+                            <div>
+                                <strong>Larissa Ribeiro</strong>
+                                <span>Preenchimento Labial</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonials__controls">
+                    <button class="testimonials__btn testimonials__btn--prev" id="testimonial-prev" aria-label="Depoimento anterior">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+                    </button>
+                    <div class="testimonials__dots" id="testimonials-dots"></div>
+                    <button class="testimonials__btn testimonials__btn--next" id="testimonial-next" aria-label="Próximo depoimento">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="faq section" id="faq">
+        <div class="container">
+            <div class="section__header animate-on-scroll">
+                <span class="section__subtitle">✦ Perguntas Frequentes</span>
+                <h2 class="section__title">Tire suas <span class="text-gradient">dúvidas</span></h2>
+            </div>
+
+            <div class="faq__list animate-on-scroll">
+                <div class="faq-item" id="faq-item-1">
+                    <button class="faq-item__question" aria-expanded="false" aria-controls="faq-answer-1">
+                        <span>Quais procedimentos a Bela Estética oferece?</span>
+                        <svg class="faq-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-item__answer" id="faq-answer-1">
+                        <p>Oferecemos uma ampla gama de procedimentos estéticos, incluindo harmonização facial, botox, preenchimento labial, limpeza de pele profunda, peeling químico, microagulhamento, bioestimuladores de colágeno, fios de PDO e muito mais. Agende uma avaliação para descobrir o melhor tratamento para você!</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" id="faq-item-2">
+                    <button class="faq-item__question" aria-expanded="false" aria-controls="faq-answer-2">
+                        <span>Os procedimentos são seguros?</span>
+                        <svg class="faq-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-item__answer" id="faq-answer-2">
+                        <p>Sim! Todos os nossos procedimentos são realizados por profissionais habilitados e certificados, utilizando produtos de marcas renomadas e aprovados pela ANVISA. Seguimos rigorosos protocolos de segurança e higiene.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" id="faq-item-3">
+                    <button class="faq-item__question" aria-expanded="false" aria-controls="faq-answer-3">
+                        <span>Preciso de uma avaliação antes do procedimento?</span>
+                        <svg class="faq-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-item__answer" id="faq-answer-3">
+                        <p>Sim, a avaliação é fundamental! Nela, nossos especialistas analisam suas necessidades, expectativas e indicam o melhor protocolo de tratamento personalizado para você. A avaliação é gratuita!</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" id="faq-item-4">
+                    <button class="faq-item__question" aria-expanded="false" aria-controls="faq-answer-4">
+                        <span>Quais são as formas de pagamento?</span>
+                        <svg class="faq-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-item__answer" id="faq-answer-4">
+                        <p>Aceitamos diversas formas de pagamento: PIX, cartões de crédito e débito (todas as bandeiras), dinheiro e parcelamento em até 12x. Consulte condições especiais para pacotes de tratamentos!</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" id="faq-item-5">
+                    <button class="faq-item__question" aria-expanded="false" aria-controls="faq-answer-5">
+                        <span>Qual o horário de funcionamento?</span>
+                        <svg class="faq-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-item__answer" id="faq-answer-5">
+                        <p>Funcionamos de segunda a sexta-feira das 8h às 18h, e aos sábados das 8h às 13h. Para sua comodidade, também atendemos com hora marcada. Entre em contato pelo WhatsApp para agendar!</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" id="faq-item-6">
+                    <button class="faq-item__question" aria-expanded="false" aria-controls="faq-answer-6">
+                        <span>É necessário algum preparo antes dos procedimentos?</span>
+                        <svg class="faq-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-item__answer" id="faq-answer-6">
+                        <p>Depende do procedimento! Alguns requerem preparo específico, como evitar exposição solar ou suspender certos medicamentos. Todas as orientações são passadas detalhadamente na avaliação. Fique tranquila, cuidamos de tudo!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CTA / CONTATO ===================== -->
+    <section class="contact section" id="contato">
+        <div class="container">
+            <div class="contact__grid">
+                <div class="contact__info animate-on-scroll">
+                    <span class="section__subtitle">✦ Entre em Contato</span>
+                    <h2 class="section__title">Agende sua avaliação <span class="text-gradient">gratuita</span></h2>
+                    <p class="contact__description">Estamos prontos para atender você! Entre em contato pelo WhatsApp ou visite nossa clínica em Aracaju.</p>
+
+                    <div class="contact__details">
+                        <div class="contact__detail">
+                            <div class="contact__detail-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div>
+                                <strong>Endereço</strong>
+                                <p>Av. Barão de Maruim, 500 - Centro<br>Aracaju - SE, 49010-340</p>
+                            </div>
+                        </div>
+
+                        <div class="contact__detail">
+                            <div class="contact__detail-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            <div>
+                                <strong>Telefone / WhatsApp</strong>
+                                <p>(79) 9 9999-9999</p>
+                            </div>
+                        </div>
+
+                        <div class="contact__detail">
+                            <div class="contact__detail-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                            </div>
+                            <div>
+                                <strong>Horário</strong>
+                                <p>Seg-Sex: 8h às 18h<br>Sábado: 8h às 13h</p>
+                            </div>
+                        </div>
+
+                        <div class="contact__detail">
+                            <div class="contact__detail-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                            </div>
+                            <div>
+                                <strong>Instagram</strong>
+                                <p>@belaestetica.aju</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="https://wa.me/5579999999999?text=Olá!%20Gostaria%20de%20agendar%20uma%20avaliação%20gratuita%20na%20Bela%20Estética!" class="btn btn--primary btn--large" target="_blank" rel="noopener" id="contact-cta">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        Agendar Avaliação Gratuita
+                    </a>
+                </div>
+
+                <div class="contact__map animate-on-scroll" data-delay="200">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.123456789!2d-37.0677!3d-10.9091!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTDCsDU0JzMyLjgiUyAzN8KwMDQnMDMuNyJX!5e0!3m2!1spt-BR!2sbr!4v1234567890" width="100%" height="450" style="border:0; border-radius: 20px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Localização da Bela Estética no Google Maps"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="#inicio" class="footer__logo">
+                        <span class="logo-icon">✦</span> Bela <span class="logo-highlight">Estética</span>
+                    </a>
+                    <p class="footer__text">Clínica de estética avançada em Aracaju, especializada em realçar a beleza natural de cada cliente com tratamentos seguros e personalizados.</p>
+                    <div class="footer__social">
+                        <a href="https://instagram.com/belaestetica.aju" target="_blank" rel="noopener" class="footer__social-link" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="currentColor" stroke-width="1.5"/></svg>
+                        </a>
+                        <a href="https://wa.me/5579999999999" target="_blank" rel="noopener" class="footer__social-link" aria-label="WhatsApp">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer__links">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#servicos">Serviços</a></li>
+                        <li><a href="#depoimentos">Depoimentos</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__links">
+                    <h4>Serviços</h4>
+                    <ul>
+                        <li><a href="#servicos">Harmonização Facial</a></li>
+                        <li><a href="#servicos">Botox</a></li>
+                        <li><a href="#servicos">Preenchimento Labial</a></li>
+                        <li><a href="#servicos">Limpeza de Pele</a></li>
+                        <li><a href="#servicos">Peeling Químico</a></li>
+                        <li><a href="#servicos">Microagulhamento</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>&copy; 2026 Bela Estética. Todos os direitos reservados.</p>
+                <p>Desenvolvido com ♥ em Aracaju-SE</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================== WHATSAPP FLOAT ===================== -->
+    <a href="https://wa.me/5579999999999?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20a%20Bela%20Estética!" class="whatsapp-float" target="_blank" rel="noopener" id="whatsapp-float" aria-label="Fale conosco pelo WhatsApp">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        <span class="whatsapp-float__tooltip">Fale conosco!</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
